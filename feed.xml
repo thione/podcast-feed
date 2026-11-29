@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Sat, 28 Nov 2026 11:14:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:15:44 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - November 29, 2026</title>
+      <description>Investor conflicts and AI bets for 2027; SpaceX and private/public finance; Anthropic employee wealth; Google agent access to Gmail; public attitudes toward Nvidia and AI; European China policy; prompt injection, token economics and robotics.</description>
+      <pubDate>Sun, 29 Nov 2026 11:15:44 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/8A79B74C-FE46-41A8-AA03-85F272BF1420/audio-6a3302e7147c405e0d4398e08e2d9b9a0a876ef64a0666f68d65d9eb06bb5a8b.mp3" length="21954696" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-11-29</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Investor conflicts and AI bets for 2027; SpaceX and private/public finance; Anthropic employee wealth; Google agent access to Gmail; public attitudes toward Nvidia and AI; European China policy; prompt injection, token economics and robotics.</itunes:summary>
+      <itunes:duration>00:22:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/a01f7a83-be95-4bdc-a49a-32438023d0b0/20261129</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - November 28, 2026</title>
       <description>Nvidia governance and credit risks; Singapore AI-chip access; AI companion safety; Blackwell economics; Google Orchestrator, llama.cpp 1.0, language token costs and agent messaging; holiday gift guides; beauty, career and creative attention.</description>
