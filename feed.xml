@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Mon, 30 Nov 2026 11:12:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:16:35 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 1, 2026</title>
+      <description>AI cryptography safeguards; Nvidia GPU pricing; Decagon fundraising and M&amp;A; biotech data; AI adoption inside organizations; clean energy investing; optical chips; attention and technology cycles; Bay Area events and Astral Codex Ten.</description>
+      <pubDate>Tue, 01 Dec 2026 11:16:35 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/2380374A-5865-4189-B1DC-BB9E1DDC859A/audio-4b3d0d6c33edf8c0e3e7557b557d0135b0b74e4ff42d5c188cdc56c355de7625.mp3" length="11533301" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-01</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>AI cryptography safeguards; Nvidia GPU pricing; Decagon fundraising and M&amp;A; biotech data; AI adoption inside organizations; clean energy investing; optical chips; attention and technology cycles; Bay Area events and Astral Codex Ten.</itunes:summary>
+      <itunes:duration>00:12:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/ff5c7cbe-c4bd-428b-b208-0a397bd07e14/20261201</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - November 30, 2026</title>
       <description>Mitra Chem and US battery supply chains; AI and venture developments from Ignite Insights; Mercor Asia expansion; Nvidia chip allocation and financing; China political and economic developments; app ownership and subscriptions.</description>
