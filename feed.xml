@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Tue, 01 Dec 2026 11:16:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:18:55 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 2, 2026</title>
+      <description>OpenAI cash burn and custom chips; Chaos Industries fundraising; cybersecurity and enterprise data; GPU rental pricing; Amazon AI book restrictions; Nvidia oversight; AI safety, publishing, water infrastructure, and effective altruism.</description>
+      <pubDate>Wed, 02 Dec 2026 11:18:55 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/0F5E5D3D-CD91-4499-AC5A-9860AF94B06C/audio-9811b75911b00d6827a4fd44c0f296297c66644a74ba76623a127a5c82d05306.mp3" length="20620988" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-02</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>OpenAI cash burn and custom chips; Chaos Industries fundraising; cybersecurity and enterprise data; GPU rental pricing; Amazon AI book restrictions; Nvidia oversight; AI safety, publishing, water infrastructure, and effective altruism.</itunes:summary>
+      <itunes:duration>00:21:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/968e566c-fd4d-470c-8cae-42a0420cde11/20261202</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 1, 2026</title>
       <description>AI cryptography safeguards; Nvidia GPU pricing; Decagon fundraising and M&amp;A; biotech data; AI adoption inside organizations; clean energy investing; optical chips; attention and technology cycles; Bay Area events and Astral Codex Ten.</description>
