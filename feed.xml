@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Wed, 02 Dec 2026 11:18:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:27:49 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 3, 2026</title>
+      <description>Tesla chip cancellation and Terafab; Gemini distillation and Chinese AI training; Nvidia oversight and export controls; Anthropic cryptography findings; Amazon AI models and chips; software productivity; China in Latin America; and a personal account from Tehran.</description>
+      <pubDate>Thu, 03 Dec 2026 11:27:49 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/09DEA029-C2D8-4B5D-AA5B-977CDF9142C7/audio-9af750f9fb91dda1e9ccbd566335610ea5b74475731f19c74a1e899b74e6b326.mp3" length="19684759" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-03</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Tesla chip cancellation and Terafab; Gemini distillation and Chinese AI training; Nvidia oversight and export controls; Anthropic cryptography findings; Amazon AI models and chips; software productivity; China in Latin America; and a personal account from Tehran.</itunes:summary>
+      <itunes:duration>00:20:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/7e315607-00a6-4f70-9b7a-46409a2d73b7/20261203</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 2, 2026</title>
       <description>OpenAI cash burn and custom chips; Chaos Industries fundraising; cybersecurity and enterprise data; GPU rental pricing; Amazon AI book restrictions; Nvidia oversight; AI safety, publishing, water infrastructure, and effective altruism.</description>
