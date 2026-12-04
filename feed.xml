@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Thu, 03 Dec 2026 11:27:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:12:24 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 4, 2026</title>
+      <description>Nvidia export-compliance testimony; unused AI compute; Snowflake and Salesforce business models; Microsoft legal AI; post-quantum security; Browder Capital; Take-Two sale analysis; 2027 trend tensions; Harmonic venture research; and Eleanor Anstruther’s literary diary.</description>
+      <pubDate>Fri, 04 Dec 2026 11:12:24 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/DD436D50-2B43-4C8B-9A6A-3D765CAE156F/audio-de654a527c5891caa5ce1add17a168aa8297940941e3c463cc016fe6b5e56f49.mp3" length="14423071" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-04</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Nvidia export-compliance testimony; unused AI compute; Snowflake and Salesforce business models; Microsoft legal AI; post-quantum security; Browder Capital; Take-Two sale analysis; 2027 trend tensions; Harmonic venture research; and Eleanor Anstruther’s literary diary.</itunes:summary>
+      <itunes:duration>00:15:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/3586db55-2f2f-4acb-93c8-fad897f8b4f3/20261204</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 3, 2026</title>
       <description>Tesla chip cancellation and Terafab; Gemini distillation and Chinese AI training; Nvidia oversight and export controls; Anthropic cryptography findings; Amazon AI models and chips; software productivity; China in Latin America; and a personal account from Tehran.</description>
