@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Fri, 04 Dec 2026 11:12:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:12:50 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 5, 2026</title>
+      <description>Amazon Trainium3SR and Ergo; data center bridge financing amid a bond drought; YouTube outside ad-sales discussions; and Beijing’s stock-market rescue risks.</description>
+      <pubDate>Sat, 05 Dec 2026 11:12:50 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/87F3683D-D42F-4B64-9A6F-8C4A7F62E5D4/audio-64754422b2e1248414d644e5d9d6aad202249dca8fa2826d555081105079d21d.mp3" length="20598836" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-05</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Amazon Trainium3SR and Ergo; data center bridge financing amid a bond drought; YouTube outside ad-sales discussions; and Beijing’s stock-market rescue risks.</itunes:summary>
+      <itunes:duration>00:21:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/7c8bb87e-0dee-49a2-b820-731cfb64a658/20261205</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 4, 2026</title>
       <description>Nvidia export-compliance testimony; unused AI compute; Snowflake and Salesforce business models; Microsoft legal AI; post-quantum security; Browder Capital; Take-Two sale analysis; 2027 trend tensions; Harmonic venture research; and Eleanor Anstruther’s literary diary.</description>
