@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Sat, 05 Dec 2026 11:12:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:14:49 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 6, 2026</title>
+      <description>Stargate and Megaspeed-linked infrastructure; Buffett and Nvidia; private equity and 2027 IPO prospects; the changing television audience; AI, climate and robotics; and AI existential risks.</description>
+      <pubDate>Sun, 06 Dec 2026 11:14:49 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/7E8AF571-A957-4B2F-A307-73C9A95E46C0/audio-7729649bad79b431073bc4f7c980056f41e3063f4d2f9481f940b4a4397c7844.mp3" length="18267460" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-06</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Stargate and Megaspeed-linked infrastructure; Buffett and Nvidia; private equity and 2027 IPO prospects; the changing television audience; AI, climate and robotics; and AI existential risks.</itunes:summary>
+      <itunes:duration>00:19:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/75d65adc-da59-4b18-9c77-8cd69a87633f/20261206</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 5, 2026</title>
       <description>Amazon Trainium3SR and Ergo; data center bridge financing amid a bond drought; YouTube outside ad-sales discussions; and Beijing’s stock-market rescue risks.</description>
