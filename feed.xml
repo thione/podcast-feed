@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Sun, 06 Dec 2026 11:14:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:13:42 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 7, 2026</title>
+      <description>Google’s AI comeback and Anthropic cash-flow forecasts; permitting reform and AI infrastructure; GM’s tech valuation ambitions; shipping fuels and investment; cryptography and markets; and traditional media disruption.</description>
+      <pubDate>Mon, 07 Dec 2026 11:13:42 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/47E0D84D-CB53-4005-A655-BE4525707BA8/audio-fd5bf25a3cac129012be7d7e49b11eca8e7029a4b2fe722868fe47b4f7a9db94.mp3" length="16120403" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-07</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Google’s AI comeback and Anthropic cash-flow forecasts; permitting reform and AI infrastructure; GM’s tech valuation ambitions; shipping fuels and investment; cryptography and markets; and traditional media disruption.</itunes:summary>
+      <itunes:duration>00:16:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/479f2488-f07f-44c5-94d7-417b88f832ff/20261207</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 6, 2026</title>
       <description>Stargate and Megaspeed-linked infrastructure; Buffett and Nvidia; private equity and 2027 IPO prospects; the changing television audience; AI, climate and robotics; and AI existential risks.</description>
