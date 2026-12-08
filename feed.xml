@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Mon, 07 Dec 2026 11:13:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:15:54 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 8, 2026</title>
+      <description>AI-powered cryptography and policy debates; White House AI and cyber staffing; JPMorgan agent payments; Nvidia governance and Gary Marcus’s commentary; AI revenue metrics; New York venture capital and defense robotics.</description>
+      <pubDate>Tue, 08 Dec 2026 11:15:54 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/EA9E68B1-E8F8-4B4B-A587-99C2BE6CE5AA/audio-534aa591b65c20eb27cd8e6b237d09cae846c9fdd1e7f772edc7afb54528719a.mp3" length="22193768" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-08</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>AI-powered cryptography and policy debates; White House AI and cyber staffing; JPMorgan agent payments; Nvidia governance and Gary Marcus’s commentary; AI revenue metrics; New York venture capital and defense robotics.</itunes:summary>
+      <itunes:duration>00:23:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/b35e155a-6294-4538-8c80-25c7bbfa241c/20261208</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 7, 2026</title>
       <description>Google’s AI comeback and Anthropic cash-flow forecasts; permitting reform and AI infrastructure; GM’s tech valuation ambitions; shipping fuels and investment; cryptography and markets; and traditional media disruption.</description>
