@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Tue, 08 Dec 2026 11:15:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:16:44 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 9, 2026</title>
+      <description>Nvidia investigations and chip-export compliance; Salesforce external-AI fees; AWS memory and CPU constraints; ByteDance AI leadership; private startup funding and neocloud financing; OpenAI cybersecurity testing; technology and society; app subscription economics.</description>
+      <pubDate>Wed, 09 Dec 2026 11:16:44 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/0339128A-E61C-4899-AC04-084647519F28/audio-541542bce49140d77100f6519a529eff1781787bdb8a024149f95b415108cc6a.mp3" length="21493269" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-09</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Nvidia investigations and chip-export compliance; Salesforce external-AI fees; AWS memory and CPU constraints; ByteDance AI leadership; private startup funding and neocloud financing; OpenAI cybersecurity testing; technology and society; app subscription economics.</itunes:summary>
+      <itunes:duration>00:22:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/68d14af2-e452-46c9-b7d1-c0eb83f17c24/20261209</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 8, 2026</title>
       <description>AI-powered cryptography and policy debates; White House AI and cyber staffing; JPMorgan agent payments; Nvidia governance and Gary Marcus’s commentary; AI revenue metrics; New York venture capital and defense robotics.</description>
