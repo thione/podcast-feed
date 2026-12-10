@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Wed, 09 Dec 2026 11:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:16:35 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 10, 2026</title>
+      <description>US battery industry deals; product pricing; Tether reserves and Bitcoin; democracy and media; AI pacing and rogue-agent containment; brain-computer interfaces; chip-export indictments; AI gadgets; orbital data center economics.</description>
+      <pubDate>Thu, 10 Dec 2026 11:16:35 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/25CE89E5-6AD8-4C56-BE68-58F4FB42451C/audio-905573327ee6030f3033ebb6efd5f97c3f79e6908923d2464059babd01b586a7.mp3" length="23332707" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-10</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>US battery industry deals; product pricing; Tether reserves and Bitcoin; democracy and media; AI pacing and rogue-agent containment; brain-computer interfaces; chip-export indictments; AI gadgets; orbital data center economics.</itunes:summary>
+      <itunes:duration>00:24:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/f2e0adda-c092-4986-a0a4-118e1aac6ac5/20261210</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 9, 2026</title>
       <description>Nvidia investigations and chip-export compliance; Salesforce external-AI fees; AWS memory and CPU constraints; ByteDance AI leadership; private startup funding and neocloud financing; OpenAI cybersecurity testing; technology and society; app subscription economics.</description>
