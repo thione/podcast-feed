@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Thu, 10 Dec 2026 11:16:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:11:57 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 11, 2026</title>
+      <description>PitchBook's AI outlook: competition for businesses selling skilled workers' time, AI investment opportunities and risks, venture and corporate deal news, and concentrated private-market fundraising and liquidity.</description>
+      <pubDate>Fri, 11 Dec 2026 11:11:57 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/42B654E5-A33C-4924-82AB-BDA993A57005/audio-b6c1ec0a1c2dfcb84c1838367ce0a018e6aac973f1135f0be91dbdff398f0c7d.mp3" length="15198803" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-11</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>PitchBook's AI outlook: competition for businesses selling skilled workers' time, AI investment opportunities and risks, venture and corporate deal news, and concentrated private-market fundraising and liquidity.</itunes:summary>
+      <itunes:duration>00:15:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/489f2f60-b313-40cf-b0be-3cd46953eb9f/20261211</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 10, 2026</title>
       <description>US battery industry deals; product pricing; Tether reserves and Bitcoin; democracy and media; AI pacing and rogue-agent containment; brain-computer interfaces; chip-export indictments; AI gadgets; orbital data center economics.</description>
