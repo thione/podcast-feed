@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Fri, 11 Dec 2026 11:11:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:14:29 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 12, 2026</title>
+      <description>Open-source AI safety; Nvidia chip-smuggling controls and The Information AM briefings; European venture fundraising; Eleanor Anstruther’s A Fairytale; Azeem Azhar’s AI optimism and policy choices; and DeepLearning.AI on learning, Amazon Ergo, cryptography, Meta’s gadget and agentic memory.</description>
+      <pubDate>Sat, 12 Dec 2026 11:14:29 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/A42EC6C4-CF7B-455C-9C0D-DC4CDF4EE892/audio-2e080ab6cc3ff30c640857dec6df45aa19aca667aae6c98169fbe299da4d73eb.mp3" length="19331166" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-12</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Open-source AI safety; Nvidia chip-smuggling controls and The Information AM briefings; European venture fundraising; Eleanor Anstruther’s A Fairytale; Azeem Azhar’s AI optimism and policy choices; and DeepLearning.AI on learning, Amazon Ergo, cryptography, Meta’s gadget and agentic memory.</itunes:summary>
+      <itunes:duration>00:20:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/527ab747-e548-475e-b441-28ff29abc190/20261212</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 11, 2026</title>
       <description>PitchBook's AI outlook: competition for businesses selling skilled workers' time, AI investment opportunities and risks, venture and corporate deal news, and concentrated private-market fundraising and liquidity.</description>
