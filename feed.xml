@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Sat, 12 Dec 2026 11:14:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:18:11 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 13, 2026</title>
+      <description>AI catastrophe preparations and The Information Weekend farewell; Nvidia’s chip-rental model and neocloud credit; PitchBook’s 2027 private-equity outlook and AI financing risks; and Exponential View on AI futures, institutional lag, orbital computing, Waymo and science.</description>
+      <pubDate>Sun, 13 Dec 2026 11:18:11 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/002B2E74-65E2-4896-914D-C663359DFD0A/audio-895a580b78161725bae12fea3609f7443a450465095b5e6a5edbf0cb2836d3e8.mp3" length="25522813" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-13</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>AI catastrophe preparations and The Information Weekend farewell; Nvidia’s chip-rental model and neocloud credit; PitchBook’s 2027 private-equity outlook and AI financing risks; and Exponential View on AI futures, institutional lag, orbital computing, Waymo and science.</itunes:summary>
+      <itunes:duration>00:26:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/d1452a07-a8cf-4316-a2b4-86015a0b8690/20261213</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 12, 2026</title>
       <description>Open-source AI safety; Nvidia chip-smuggling controls and The Information AM briefings; European venture fundraising; Eleanor Anstruther’s A Fairytale; Azeem Azhar’s AI optimism and policy choices; and DeepLearning.AI on learning, Amazon Ergo, cryptography, Meta’s gadget and agentic memory.</description>
