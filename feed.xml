@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Sun, 13 Dec 2026 11:18:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:14:54 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 14, 2026</title>
+      <description>Robotaxi delivery logistics and Autolane; Nvidia’s chip rentals, neocloud credit and competition; software private-credit bargains and PitchBook’s private-market news; proposed U.S. restrictions on Chinese access to AI compute.</description>
+      <pubDate>Mon, 14 Dec 2026 11:14:54 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/6042E558-412A-4228-B4D7-79AA2E1574AC/audio-9052ed91a6f11a6949116056e06bc7f17cabb7e7f4546daaa63a1f467b692a4d.mp3" length="24942686" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-14</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Robotaxi delivery logistics and Autolane; Nvidia’s chip rentals, neocloud credit and competition; software private-credit bargains and PitchBook’s private-market news; proposed U.S. restrictions on Chinese access to AI compute.</itunes:summary>
+      <itunes:duration>00:25:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/a5768233-0a60-472d-bba9-e0b01267e6bb/20261214</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 13, 2026</title>
       <description>AI catastrophe preparations and The Information Weekend farewell; Nvidia’s chip-rental model and neocloud credit; PitchBook’s 2027 private-equity outlook and AI financing risks; and Exponential View on AI futures, institutional lag, orbital computing, Waymo and science.</description>
