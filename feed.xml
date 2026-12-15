@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Mon, 14 Dec 2026 11:14:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:14:06 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 15, 2026</title>
+      <description>AI security and cryptography; 2027 AI financing and Nvidia; NeurIPS concentration; GPT-6.3 Astra and quantum export rules; enterprise agents; electric freight; Gen Z; AI-assisted job applications; private-market unicorn rankings.</description>
+      <pubDate>Tue, 15 Dec 2026 11:14:06 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/6500A509-0EB9-47D1-9A97-1B0C9FDE05E2/audio-a3376fde2f4067c24ddae612d7f07ad635656789dca5044f490d29765a947f84.mp3" length="19635858" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-15</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>AI security and cryptography; 2027 AI financing and Nvidia; NeurIPS concentration; GPT-6.3 Astra and quantum export rules; enterprise agents; electric freight; Gen Z; AI-assisted job applications; private-market unicorn rankings.</itunes:summary>
+      <itunes:duration>00:20:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/f35d923b-418d-4c6b-83c4-bc3566b4206a/20261215</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 14, 2026</title>
       <description>Robotaxi delivery logistics and Autolane; Nvidia’s chip rentals, neocloud credit and competition; software private-credit bargains and PitchBook’s private-market news; proposed U.S. restrictions on Chinese access to AI compute.</description>
