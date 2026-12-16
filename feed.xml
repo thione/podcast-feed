@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Tue, 15 Dec 2026 11:14:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:17:05 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 16, 2026</title>
+      <description>Open AI science and tiered access; leadership, consent and meaningful exit; digital politics, AI culture and Congressional transparency; AI assistant moats, venture funding and European take-privates.</description>
+      <pubDate>Wed, 16 Dec 2026 11:17:05 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/1A368409-0C43-4D9E-A0FF-86777B3D14F6/audio-69f1f250e312e6a2e9c31e3cf0b7a68ede4c165c11fb953cbaa69547e02acbb0.mp3" length="21698069" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-16</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Open AI science and tiered access; leadership, consent and meaningful exit; digital politics, AI culture and Congressional transparency; AI assistant moats, venture funding and European take-privates.</itunes:summary>
+      <itunes:duration>00:22:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/d46b9255-8f1f-467d-83f9-75aecbc8731a/20261216</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 15, 2026</title>
       <description>AI security and cryptography; 2027 AI financing and Nvidia; NeurIPS concentration; GPT-6.3 Astra and quantum export rules; enterprise agents; electric freight; Gen Z; AI-assisted job applications; private-market unicorn rankings.</description>
