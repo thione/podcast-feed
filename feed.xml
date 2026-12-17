@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Wed, 16 Dec 2026 11:17:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:15:46 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 17, 2026</title>
+      <description>AI chip financing and token budgets; OpenAI IPO and AI oversight; Replit/Cline and computer-control agents; private equity AI consultants; EV credits; biotech venture funding; affordable expertise; SMC Heroes and Consider updates.</description>
+      <pubDate>Thu, 17 Dec 2026 11:15:46 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/7E964CC4-68BA-4420-98DE-C4421704DAEE/audio-227be56b5bb20442e107706beb16d31408d4d5cbd96253b0fd310e9cdd6bdfc9.mp3" length="20434578" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-17</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>AI chip financing and token budgets; OpenAI IPO and AI oversight; Replit/Cline and computer-control agents; private equity AI consultants; EV credits; biotech venture funding; affordable expertise; SMC Heroes and Consider updates.</itunes:summary>
+      <itunes:duration>00:21:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/1e7adf67-2e13-4376-b794-91d79dcddbd4/20261217</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 16, 2026</title>
       <description>Open AI science and tiered access; leadership, consent and meaningful exit; digital politics, AI culture and Congressional transparency; AI assistant moats, venture funding and European take-privates.</description>
