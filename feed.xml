@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Thu, 17 Dec 2026 11:15:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:15:06 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 18, 2026</title>
+      <description>Enterprise AI competition and Copilot growth; personal agents and AI governance; OpenAI devices and Meta Muse; China memory-chip demand; Gemini cybersecurity; Databricks valuation and AI hardware; precision-oncology research announcement.</description>
+      <pubDate>Fri, 18 Dec 2026 11:15:06 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/8947D839-4390-47FB-8A95-D3AB1D678163/audio-a28afe526784a1060383571be4892a13b7a69af4af97348c463b9c5f83538628.mp3" length="21174366" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-18</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Enterprise AI competition and Copilot growth; personal agents and AI governance; OpenAI devices and Meta Muse; China memory-chip demand; Gemini cybersecurity; Databricks valuation and AI hardware; precision-oncology research announcement.</itunes:summary>
+      <itunes:duration>00:22:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/89414040-c132-40ac-b9d0-0d6843c11a18/20261218</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 17, 2026</title>
       <description>AI chip financing and token budgets; OpenAI IPO and AI oversight; Replit/Cline and computer-control agents; private equity AI consultants; EV credits; biotech venture funding; affordable expertise; SMC Heroes and Consider updates.</description>
