@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Fri, 18 Dec 2026 11:15:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:14:10 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 19, 2026</title>
+      <description>U.S. chip export controls and Ooredoo’s paused Indonesian data-center deal; Stripe’s agent-shopping commissions and monetization incentives; Nvidia board testimony, New York delivery regulation and Alibaba AI revenue; The Batch’s open-model editorial, OpenAI, Qwen4, Gemini live models and AI self-improvement; Sustainable Media Center’s year-end voices; Astral Codex Ten’s 2026 reader survey. Sources: The Information, The Batch / DeepLearning.AI, Signals / Sustainable Media Center, and Astral Codex Ten.</description>
+      <pubDate>Sat, 19 Dec 2026 11:14:10 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/5B22BE61-C71F-4FD0-858E-EE884FAC588B/audio-092e53b61265399a6147832a89edcb122f3622e0809dde50c61383daf488bc4e.mp3" length="24093393" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-19</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>U.S. chip export controls and Ooredoo’s paused Indonesian data-center deal; Stripe’s agent-shopping commissions and monetization incentives; Nvidia board testimony, New York delivery regulation and Alibaba AI revenue; The Batch’s open-model editorial, OpenAI, Qwen4, Gemini live models and AI self-improvement; Sustainable Media Center’s year-end voices; Astral Codex Ten’s 2026 reader survey. Sources: The Information, The Batch / DeepLearning.AI, Signals / Sustainable Media Center, and Astral Codex Ten.</itunes:summary>
+      <itunes:duration>00:25:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/3e73ff30-21ca-48df-9103-869117737ce8/20261219</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 18, 2026</title>
       <description>Enterprise AI competition and Copilot growth; personal agents and AI governance; OpenAI devices and Meta Muse; China memory-chip demand; Gemini cybersecurity; Databricks valuation and AI hardware; precision-oncology research announcement.</description>
