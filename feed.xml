@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Sat, 19 Dec 2026 11:14:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:11:10 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 21, 2026</title>
+      <description>The Information: Washington’s chip-access restrictions, Southeast Asian neoclouds and Chinese customers, the February 17 authorization deadline, unclear colocation coverage, and expanded customer-compliance obligations.</description>
+      <pubDate>Mon, 21 Dec 2026 11:11:10 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/CE78105A-586B-4C4C-9740-348AF4A36C80/audio-2985109e8c8c22a13faf5d967e916f064178b8a1f189af211d1a947350aac24b.mp3" length="17259342" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-21</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>The Information: Washington’s chip-access restrictions, Southeast Asian neoclouds and Chinese customers, the February 17 authorization deadline, unclear colocation coverage, and expanded customer-compliance obligations.</itunes:summary>
+      <itunes:duration>00:17:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/1cf18162-1b5c-4be7-8c40-7e1fde9c2852/20261221</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 19, 2026</title>
       <description>U.S. chip export controls and Ooredoo’s paused Indonesian data-center deal; Stripe’s agent-shopping commissions and monetization incentives; Nvidia board testimony, New York delivery regulation and Alibaba AI revenue; The Batch’s open-model editorial, OpenAI, Qwen4, Gemini live models and AI self-improvement; Sustainable Media Center’s year-end voices; Astral Codex Ten’s 2026 reader survey. Sources: The Information, The Batch / DeepLearning.AI, Signals / Sustainable Media Center, and Astral Codex Ten.</description>
