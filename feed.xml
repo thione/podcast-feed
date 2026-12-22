@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Mon, 21 Dec 2026 11:11:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:19:48 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 22, 2026</title>
+      <description>Autonomous AI workflows and the human role; the prosperity paradox and an AI-transformed economy; developer access and AI industry accountability; OpenAI's hardware strategy; Amazon's streaming-subscription marketplace; venture fund survival; Anthropic research limits, chip-export legislation, Meta data sharing and reverse-acquihire scrutiny.</description>
+      <pubDate>Tue, 22 Dec 2026 11:19:48 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/3A6C81AE-D2CA-4680-8323-ADFFAC491CF5/audio-cded92a2c8918f15e059497c7680c4e47b37d3213c46728e80d3d555e28c930b.mp3" length="24920952" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-22</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Autonomous AI workflows and the human role; the prosperity paradox and an AI-transformed economy; developer access and AI industry accountability; OpenAI's hardware strategy; Amazon's streaming-subscription marketplace; venture fund survival; Anthropic research limits, chip-export legislation, Meta data sharing and reverse-acquihire scrutiny.</itunes:summary>
+      <itunes:duration>00:25:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/45926234-9f4e-4027-ba73-c890d4222fb8/20261222</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 21, 2026</title>
       <description>The Information: Washington’s chip-access restrictions, Southeast Asian neoclouds and Chinese customers, the February 17 authorization deadline, unclear colocation coverage, and expanded customer-compliance obligations.</description>
