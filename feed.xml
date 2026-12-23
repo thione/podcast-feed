@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Tue, 22 Dec 2026 11:19:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:15:36 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 23, 2026</title>
+      <description>AI safety and restricted frontier access; commercialization; parenting twins; household cyber resilience; SaaS/database economics; M&amp;A; AI chip financing and export enforcement; Canadian defense startups.</description>
+      <pubDate>Wed, 23 Dec 2026 11:15:36 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/30045796-E33B-4E1E-8FE6-55C5986BC6D1/audio-df9ffef3449a6cf722826b61fedcab34da99788b06b8464ecc05bb131a66bfeb.mp3" length="21106238" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-23</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>AI safety and restricted frontier access; commercialization; parenting twins; household cyber resilience; SaaS/database economics; M&amp;A; AI chip financing and export enforcement; Canadian defense startups.</itunes:summary>
+      <itunes:duration>00:21:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/5f5f59ba-3661-4499-8848-8226a7433a34/20261223</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 22, 2026</title>
       <description>Autonomous AI workflows and the human role; the prosperity paradox and an AI-transformed economy; developer access and AI industry accountability; OpenAI's hardware strategy; Amazon's streaming-subscription marketplace; venture fund survival; Anthropic research limits, chip-export legislation, Meta data sharing and reverse-acquihire scrutiny.</description>
