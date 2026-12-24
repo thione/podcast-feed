@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Wed, 23 Dec 2026 11:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:30:19 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 24, 2026</title>
+      <description>AI infrastructure economics and safety; Apple developer governance; venture deals; robotics; consciousness; holiday books; 2027 exponential gap.</description>
+      <pubDate>Thu, 24 Dec 2026 11:30:19 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/FD433BF3-10C2-4EC7-BF24-B9425D12CA24/audio-73760e54e862d4c7240c453fe27d4a9b069cc873b4bce644773c2de7382531ae.mp3" length="22324589" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-24</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>AI infrastructure economics and safety; Apple developer governance; venture deals; robotics; consciousness; holiday books; 2027 exponential gap.</itunes:summary>
+      <itunes:duration>00:23:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/6a0d648a-6cc5-4b7b-8db7-c96e8c74f15b/20261224</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 23, 2026</title>
       <description>AI safety and restricted frontier access; commercialization; parenting twins; household cyber resilience; SaaS/database economics; M&amp;A; AI chip financing and export enforcement; Canadian defense startups.</description>
