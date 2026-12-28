@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Mon, 28 Dec 2026 07:00:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:46:19 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,18 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 28, 2026</title>
+      <description>ByteDance’s microdrama expansion; the year in private markets; Gary Marcus’s critique of Anthropic revenue and valuation; new technology and business podcasts; U.S.–China trade and supply-chain risks. Based on five newsletters from The Information, PitchBook and Marcus on AI.</description>
+      <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/5C5ACFE3-3D6E-48A5-A27C-C0E2078D68BD/audio-1e3931d79aaf42ff67dd3a7a69f71a61b34aab01f32d257852f3614098a0899c.mp3" length="19413086" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-28</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>ByteDance’s microdrama expansion; the year in private markets; Gary Marcus’s critique of Anthropic revenue and valuation; new technology and business podcasts; U.S.–China trade and supply-chain risks. Based on five newsletters from The Information, PitchBook and Marcus on AI.</itunes:summary>
+      <itunes:duration>00:20:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/b59b18df-4e06-4571-9950-dae9e96bc215/20261228</link>
+    </item>
     <item>
       <title>Lorenzo's Daily Deep Dive - December 27, 2026</title>
       <description>December 27 edition: AI and scientific discovery; superintelligence, institutions and culture; 2026 credit-market review; private-market liquidity, AI investment and research; The Information’s favorite videogames. Based on five newsletters from PitchBook, Exponential View and The Information.</description>
