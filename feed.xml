@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Fri, 25 Dec 2026 13:31:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:00:59 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,18 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 27, 2026</title>
+      <description>December 27 edition: AI and scientific discovery; superintelligence, institutions and culture; 2026 credit-market review; private-market liquidity, AI investment and research; The Information’s favorite videogames. Based on five newsletters from PitchBook, Exponential View and The Information.</description>
+      <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://data.autocontentapi.com/managed-products/58B2FA30-563E-4524-B034-3FDFBDC4DAD7/audio-b9a165d9cbd803323ed648a93f06e46197ddf5f6bdc394c4863a4a1b042a6a85.mp3" length="23198124" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-27</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>December 27 edition: AI and scientific discovery; superintelligence, institutions and culture; 2026 credit-market review; private-market liquidity, AI investment and research; The Information’s favorite videogames. Based on five newsletters from PitchBook, Exponential View and The Information.</itunes:summary>
+      <itunes:duration>00:24:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://autocontentapi.com/share/podcast/53c8620f-228c-4136-8337-d5f89ea61d19/20261228</link>
+    </item>
     <item>
       <title>Lorenzo's Daily Deep Dive - December 25, 2026</title>
       <description>AI regulation and agent oversight; ByteDance leadership; hard-tech venture investment; SpaceX and Starlink; 2026 technology retrospective; Marcus on AI; Christmas reflection.</description>
