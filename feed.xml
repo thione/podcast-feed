@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Wed, 30 Dec 2026 12:27:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:40:20 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -48,6 +48,18 @@
       <itunes:duration>00:12:16</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <link>https://thione.github.io/podcast-feed/audio/episode-2026-12-30-edited.mp3</link>
+    </item>
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 29, 2026</title>
+      <description>Nine newsletters: The Batch on decision models and software factories; Exponential View on solar and battery constraints; PitchBook on 2027 tech IPOs; The Information on Fluidstack, CoreWeave, Anthropic researcher restrictions and global technology news; Gary Marcus on Anthropic; and Astral Codex Ten. Edited from the original-host recording to remove inaccurate passages, with no replacement speech.</description>
+      <pubDate>Tue, 29 Dec 2026 21:57:01 +0000</pubDate>
+      <enclosure url="https://thione.github.io/podcast-feed/audio/episode-2026-12-29-edited.mp3" length="8159326" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-29</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Nine newsletters: The Batch on decision models and software factories; Exponential View on solar and battery constraints; PitchBook on 2027 tech IPOs; The Information on Fluidstack, CoreWeave, Anthropic researcher restrictions and global technology news; Gary Marcus on Anthropic; and Astral Codex Ten. Edited from the original-host recording to remove inaccurate passages, with no replacement speech.</itunes:summary>
+      <itunes:duration>00:17:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://thione.github.io/podcast-feed/audio/episode-2026-12-29-edited.mp3</link>
     </item>
 
     <item>
