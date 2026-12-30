@@ -11,7 +11,7 @@
     <language>en-us</language>
     <copyright>© 2026 Lorenzo Thione</copyright>
     <managingEditor>lorenzo@gaingels.com (Lorenzo Thione)</managingEditor>
-    <lastBuildDate>Mon, 28 Dec 2026 11:46:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:27:03 +0000</lastBuildDate>
     <atom:link href="https://thione.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
     <itunes:author>Lorenzo Thione</itunes:author>
@@ -37,6 +37,19 @@
     </image>
 
     <!-- Episodes will be added here by automation -->
+    <item>
+      <title>Lorenzo's Daily Deep Dive - December 30, 2026</title>
+      <description>Eleven newsletters: PitchBook on Nvidia; The Information on IPO taxes, Oracle chip financing, Anthropic data policies and developer response, AI industry charts, medical evidence and global technology news; Marcus on AI; Signals–SMC; and Exponential View. Cut-only edit retaining the original hosts, with no replacement speech.</description>
+      <pubDate>Wed, 30 Dec 2026 12:27:03 +0000</pubDate>
+      <enclosure url="https://thione.github.io/podcast-feed/audio/episode-2026-12-30-edited.mp3" length="5888971" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-2026-12-30</guid>
+      <itunes:author>Lorenzo Thione</itunes:author>
+      <itunes:summary>Eleven newsletters: PitchBook on Nvidia; The Information on IPO taxes, Oracle chip financing, Anthropic data policies and developer response, AI industry charts, medical evidence and global technology news; Marcus on AI; Signals–SMC; and Exponential View. Cut-only edit retaining the original hosts, with no replacement speech.</itunes:summary>
+      <itunes:duration>00:12:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://thione.github.io/podcast-feed/audio/episode-2026-12-30-edited.mp3</link>
+    </item>
+
     <item>
       <title>Lorenzo's Daily Deep Dive - December 28, 2026</title>
       <description>ByteDance’s microdrama expansion; the year in private markets; Gary Marcus’s critique of Anthropic revenue and valuation; new technology and business podcasts; U.S.–China trade and supply-chain risks. Based on five newsletters from The Information, PitchBook and Marcus on AI.</description>
